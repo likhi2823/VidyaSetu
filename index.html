@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VidyaSetu - Digital Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>📚 VidyaSetu</h1>
+    <p>Digital Library & Knowledge Sharing Platform</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#library">Library</a>
+    <a href="#quiz">Quiz</a>
+    <a href="#share">Share</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome to VidyaSetu!</h2>
+    <p>Learn, Explore and Share Knowledge.</p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>📖 Digital Library</h3>
+            <p>Read educational materials.</p>
+            <a href="#library">Explore</a>
+        </div>
+
+        <div class="card">
+            <h3>🎧 Audio Learning</h3>
+            <p>Listen to lessons in English.</p>
+            <button onclick="playLesson()">Listen</button>
+        </div>
+
+        <div class="card">
+            <h3>🧠 Quiz Zone</h3>
+            <p>Test your knowledge.</p>
+            <a href="#quiz">Start Quiz</a>
+        </div>
+
+        <div class="card">
+            <h3>💬 Share Knowledge</h3>
+            <p>Share your questions and ideas.</p>
+            <a href="#share">Share</a>
+        </div>
+    </div>
+</section>
+
+<section id="library">
+    <h2>Digital Library</h2>
+    <input id="search" placeholder="Search books..."
+           oninput="searchBooks()">
+
+    <div id="bookList">
+        <div class="card book">
+            <h3>📘 Science - Class 8</h3>
+            <p>Chapter: Sound</p>
+            <button onclick="readLesson()">Read</button>
+        </div>
+
+        <div class="card book">
+            <h3>📗 Mathematics - Class 8</h3>
+            <p>Chapter: Numbers</p>
+            <button onclick="showMessage('Math lesson coming soon!')">Read</button>
+        </div>
+
+        <div class="card book">
+            <h3>📙 Social Science - Class 8</h3>
+            <p>Chapter: Our World</p>
+            <button onclick="showMessage('Social Science lesson coming soon!')">Read</button>
+        </div>
+    </div>
+</section>
+
+<section id="lesson" class="hidden">
+    <h2>Science - Sound</h2>
+    <p>Sound is a form of energy produced by vibrating objects.</p>
+    <p>Sound travels through air, water and solids.</p>
+    <button onclick="playLesson()">🔊 Listen to Lesson</button>
+</section>
+
+<section id="quiz">
+    <h2>Quiz Zone</h2>
+    <p>What produces sound?</p>
+
+    <button onclick="checkAnswer('Light')">Light</button>
+    <button onclick="checkAnswer('Vibration')">Vibration</button>
+    <button onclick="checkAnswer('Shadow')">Shadow</button>
+
+    <h3 id="result"></h3>
+</section>
+
+<section id="share">
+    <h2>Ask & Share Knowledge</h2>
+    <input id="student" placeholder="Enter your name">
+    <textarea id="message"
+              placeholder="Write your question or idea"></textarea>
+    <button onclick="shareKnowledge()">Submit</button>
+
+    <div id="posts"></div>
+</section>
+
+<footer>
+    <p>© 2026 VidyaSetu | Learning for Everyone</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
